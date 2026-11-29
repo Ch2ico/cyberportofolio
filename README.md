@@ -9,6 +9,7 @@ Je m'appelle Thomas Floret et je cherche un premier poste d'analyste SOC à Lyon
 | Date | Analyse | Outils | Thèmes |
 | --- | --- | --- | --- |
 | 2026-10-11 | [FormBook / Xloader : identification d'un poste infecté](incidents/2026-08-09-formbook-xloader/) | Wireshark, CyberChef | pcap, Active Directory, C2 HTTP, domaines leurres |
+| 2026-11-29 | [Incident Linux : compromission SSH d'un poste de travail, de l'alerte à l'éradication](incidents/2026-11-26-compromission-ssh-linux/) | Kali, Wazuh, auditd, OPNsense | brute force SSH, sudo, persistance, confinement, RGPD |
 
 ## Triage de malware
 
