@@ -35,5 +35,4 @@ Je m'appelle Thomas Floret et je cherche un premier poste d'analyste SOC à Lyon
 | --- | --- | --- | --- |
 | 2026-10-23 | [Homelab SOC : segmentation, détection et durcissement Samba](homelab/) | OPNsense, Suricata, Zeek, Proxmox, Kali, Metasploit | VLAN, IDS, CVE-2007-2447, moindre privilège |
 | 2026-11-19 | [Homelab SOC : détecter un brute force NTLM avec Wazuh](homelab/wazuh/) | Wazuh, Zeek, Kali, Proxmox | SIEM, NTLM, règle de corrélation, MITRE ATT&CK |
-
 | 2026-11-29 | [Homelab SOC : le lab et la méthode des incidents](homelab/lab-et-methode/) | OPNsense, Proxmox, Kali, Wazuh, auditd, Clonezilla | segmentation, victime physique, baseline, preuve d'éradication |
