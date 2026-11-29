@@ -4,7 +4,7 @@
 
 ## Contexte
 
-Cet incident oppose deux machines de mon homelab : Kali (10.0.20.135), l'attaquant, et un portable Ubuntu de test (10.0.30.20), la victime. Les IOC nécessaires à la reconstitution de l'attaque sont remontés par mon SIEM Wazuh, que j'ai mis en place lors de mon dernier write-up, [Détecter un brute force NTLM avec Wazuh](../../homelab/wazuh/).
+Cet incident oppose deux machines de mon homelab : Kali (10.0.20.135), l'attaquant, et un portable Ubuntu de test (10.0.30.20), la victime. Les IOC nécessaires à la reconstitution de l'attaque sont remontés par mon SIEM Wazuh, que j'ai mis en place lors de mon dernier write-up, [Détecter un brute force NTLM avec Wazuh](../../homelab/wazuh/). Le lab et la méthode de baseline sont décrits dans [Homelab SOC : le lab et la méthode des incidents](../../homelab/lab-et-methode/).
 
 Le poste « victime » avait deux faiblesses créées pour l'analyse : le compte jmartin avec un mot de passe faible, joignable en SSH, et une règle sudo qui lui permet de lancer `find` en root sans mot de passe.
 
