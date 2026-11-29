@@ -2,8 +2,6 @@
 
 **Outils :** Kali (hydra), Wazuh 4.14, auditd, OPNsense
 
-> Heures en UTC. Le tableau de bord Wazuh affiche l'heure de Paris (UTC+1 en novembre). Le lab, la détection et la méthode de baseline sont décrits dans [Homelab SOC : le lab et la méthode des incidents](../../homelab/lab-et-methode/).
-
 ## Contexte
 
 Cet incident oppose deux machines de mon homelab : Kali (10.0.20.135), l'attaquant, et un portable Ubuntu de test (10.0.30.20), la victime. Les IOC nécessaires à la reconstitution de l'attaque sont remontés par mon SIEM Wazuh, que j'ai mis en place lors de mon dernier write-up, [Détecter un brute force NTLM avec Wazuh](../../homelab/wazuh/).
