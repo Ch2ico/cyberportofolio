@@ -46,9 +46,15 @@ Le shell renvoyé s'est fermé à 20:15 et la session SSH de jmartin à 20:25. A
 
 **Préservation.** Avant toute suppression, j'ai archivé les preuves (journaux, fichiers de comptes, service, clés) et calculé une première empreinte SHA-256. Une fois les archives copiées sur mon PC fixe, j'ai calculé une deuxième empreinte SHA-256. Une fois les empreintes comparées et identiques, les preuves sont intactes.
 
+![Empreintes SHA-256 des deux archives de preuves, recalculées sur le PC fixe](img/05-sha256-archives.png)
+
 **Éradication.** J'ai supprimé la clé SSH, le service, le compte evildude, la copie de secrets.txt et les traces de Kali dans known_hosts de root.
 
-**Preuve.** J'ai relancé le script de baseline et comparé le relevé à la référence d'avant l'incident avec `diff -r`. Chaque écart restant est rattaché à une cause bénigne. Une fois toutes les causes vérifiées, j'ai désactivé les règles de confinement, puis vérifié depuis Kali que le port SSH du portable répondait de nouveau.
+**Preuve.** J'ai relancé le script de baseline et comparé le relevé à la référence d'avant l'incident avec `diff -r`. Chaque écart restant est rattaché à une cause bénigne.
+
+![diff -rq entre la référence d'avant l'incident et le relevé après éradication : 4 fichiers différents, tous expliqués (Kali)](img/06-diff-eradication.png)
+
+Une fois toutes les causes vérifiées, j'ai désactivé les règles de confinement, puis vérifié depuis Kali que le port SSH du portable répondait de nouveau.
 
 ## Volet RGPD
 
