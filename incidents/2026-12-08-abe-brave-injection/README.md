@@ -1,4 +1,4 @@
-# Pentest assisté par IA du coffre-fort Brave (App-Bound)
+# App-Bound Encryption de Brave : injection de processus et détection Sysmon
 
 **Outils :** Kali, PowerShell, Sysmon, Brave 158
 

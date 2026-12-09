@@ -10,7 +10,7 @@ Je m'appelle Thomas Floret et je cherche un premier poste d'analyste SOC à Lyon
 | --- | --- | --- | --- |
 | 2026-10-11 | [FormBook / Xloader : identification d'un poste infecté](incidents/2026-08-09-formbook-xloader/) | Wireshark, CyberChef | pcap, Active Directory, C2 HTTP, domaines leurres |
 | 2026-11-29 | [Incident Linux : compromission SSH d'un poste de travail, de l'alerte à l'éradication](incidents/2026-11-26-compromission-ssh-linux/) | Kali, Wazuh, auditd, OPNsense | brute force SSH, sudo, persistance, confinement, RGPD |
-| 2026-12-09 | [ABE Brave : l'injection passe, le coffre tient](incidents/2026-12-08-abe-brave-injection/) | Kali, PowerShell, Sysmon | App-Bound Encryption, injection de processus, service COM, détection Sysmon |
+| 2026-12-09 | [App-Bound Encryption de Brave : injection de processus et détection Sysmon](incidents/2026-12-08-abe-brave-injection/) | Kali, PowerShell, Sysmon | App-Bound Encryption, injection de processus, service COM, détection Sysmon |
 
 ## Triage de malware
 
