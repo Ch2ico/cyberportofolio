@@ -26,7 +26,7 @@ La base `LoginData` contient pour chaque site l'URL, le nom d'utilisateur et un 
 
 Les fichiers exfiltrés contiennent les deux clés. La première est inutile (les mots de passe sont passés à l'ABE). La deuxième est le coffre-fort proprement dit.
 
-## Le 9/12 : quatre échecs identiques, obtenus en itérant à l'aveugle
+## Le 9/12 : quatre contextes, le même échec
 
 J'ai appelé le service d'élévation de Brave par son interface COM, en me faisant passer pour le navigateur, dans quatre contextes de plus en plus réalistes : une session PowerShell ordinaire, une DLL injectée dans un brave.exe vierge, la même injection avec une sécurité COM différente (`CoInitializeSecurity` en IMPERSONATE), puis une injection dans un brave.exe vivant, avec une vraie session de navigateur ouverte. J'ai avancé avec GLM 5.3 en appui, par sondes successives : lire la doc de l'API COM, ajuster un paramètre, retester, sans aller lire le vrai code de Brave. Les quatre contextes donnent le même résultat.
 
