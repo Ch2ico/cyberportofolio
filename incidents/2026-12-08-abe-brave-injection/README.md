@@ -40,7 +40,7 @@ Powershell ouvre brave avec le niveau d'accès 0x142A : écriture et opération 
 
 ## Le 10/12 : la bonne question n'était pas « est-ce que ça résiste », mais « qu'est-ce qui cloche dans mon client »
 
-Un même code d'erreur sur quatre variantes différentes ne prouve rien sur la cible : ça devrait faire suspecter mon propre client avant de conclure que la défense résiste. Je n'avais lu que la doc générale de l'API COM, jamais le vrai code de Brave. Malgré l'échec, je sais déjà deux choses : le handler du service répond, et l'injection fonctionne techniquement (écriture mémoire, création de thread). Ce point de départ me permet de relancer l'IA avec une question différente : je garde le contexte d'une session à l'autre, et je demande à Deepseek 4.1-Flash pourquoi appeler la vtable en C, où je dois manipuler moi-même chaque pointeur.
+L'échec avec la première IA m'a permis de comprendre les composants et les mécanismes de l'App-Bound Encryption : le handler du service répond, et l'injection fonctionne techniquement (écriture mémoire, création de thread). Reprendre ces éléments avec l'IA m'a permis de faire le point et de relancer la recherche : je garde le contexte d'une session à l'autre, et je pose une question différente à Deepseek 4.1-Flash, sur la gestion des pointeurs lors de l'appel à la vtable en C.
 
 Deepseek 4.1-Flash identifie le vrai problème : une erreur de gestion des pointeurs côté DLL, dans l'appel à la vtable lui-même. Corriger ce point a permis de comprendre et de régler les problèmes qu'il cachait, en cascade : un argument mal placé dans l'appel, un réglage de sécurité manquant, et les données envoyées dans le mauvais format. Trois erreurs dans mon propre code, pas une résistance du navigateur.
 
