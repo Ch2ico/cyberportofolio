@@ -90,4 +90,4 @@ Les défenses intégrées ont coûté 4 EUR et 1h45 à contourner, et l'incident
 - Un agent Wazuh sans manager disponible continue de bufferiser ses événements localement, et les flushe d'un coup à la reconnexion : un retard ne veut pas dire une absence de détection.
 - Defender est constitué d'au moins trois couches (CmdLine:_, amsi:_, behavior:_), et la couche comportementale est la plus difficile à contourner.
 - La couche comportementale ajoute une dimension non déterministe à l'exécution d'un payload : un même patch peut être détecté sur un compte et pas sur un autre.
-- Un coffre de mots de passe de navigateur s'exfiltre facilement, mais peut rester bloqué au déchiffrement une fois hors ligne : l'App-Bound Encryption de Brave a tenu, détail dans [App-Bound Encryption de Brave](../2026-12-08-abe-brave-injection/).
+- Un coffre de mots de passe de navigateur s'exfiltre facilement, et le déchiffrement hors ligne a d'abord buté sur un verrou d'identité avant de céder : détail dans [App-Bound Encryption de Brave](../2026-12-08-abe-brave-injection/).
