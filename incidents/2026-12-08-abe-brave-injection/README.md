@@ -1,4 +1,4 @@
-# App-Bound Encryption de Brave : l'injection passe, le coffre tient puis cède
+# App-Bound Encryption de Brave : injection mémoire et coffre ouvert
 
 **Outils :** Kali, PowerShell, Sysmon, Brave 158
 
