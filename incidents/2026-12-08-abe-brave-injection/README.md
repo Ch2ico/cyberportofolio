@@ -38,7 +38,7 @@ J'ai appelé le service d'élévation de Brave par son interface COM, en me fais
 
 Powershell ouvre brave avec le niveau d'accès 0x142A : écriture et opération mémoire, création de thread (pas de lecture : PROCESS_VM_READ n'est pas demandé). Le CallTrace se termine par UNKNOWN : la pile d'appels remonte vers du code sans module nommé, la DLL injectée. Les adresses sont bien injectées, le processus ne crashe pas, le thread distant démarre. Et pourtant le HRESULT reste 0x8004A001 : l'injection remplit toutes les prérogatives techniques, mais l'interface COM reste un mur. Je conclus, à ce stade, que l'ABE tient.
 
-## Le 10/12 : la bonne question n'était pas « est-ce que ça résiste », mais « qu'est-ce qui cloche dans mon client »
+## Le 10/12 : le problème n'était pas la défense, c'était mon client
 
 L'échec avec GLM 5.3 m'a permis de comprendre les composants et les mécanismes de l'App-Bound Encryption : le handler du service répond, et l'injection fonctionne techniquement (écriture mémoire, création de thread). Reprendre ces éléments avec Deepseek 4.1-Flash m'a permis de faire le point et de relancer la recherche : je garde le contexte d'une session à l'autre, et je lui pose des questions différentes pour comprendre les blocages, notamment sur la gestion des pointeurs entre C et C++ lors de l'appel à la vtable.
 
