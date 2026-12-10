@@ -28,7 +28,7 @@ Les fichiers exfiltrés contiennent les deux clés. La première est inutile (le
 
 ## Le 9/12 : quatre contextes, le même échec
 
-J'ai appelé le service d'élévation de Brave par son interface COM, en me faisant passer pour le navigateur, dans quatre contextes de plus en plus réalistes : une session PowerShell ordinaire, une DLL injectée dans un brave.exe vierge, la même injection avec une sécurité COM différente (`CoInitializeSecurity` en IMPERSONATE), puis une injection dans un brave.exe vivant, avec une vraie session de navigateur ouverte. J'ai avancé avec GLM 5.3 en appui, par sondes successives : lire la doc de l'API COM, ajuster un paramètre, retester, sans aller lire le vrai code de Brave. Les quatre contextes donnent le même résultat.
+J'ai appelé le service d'élévation de Brave par son interface COM, en me faisant passer pour le navigateur, dans quatre contextes de plus en plus réalistes : une session PowerShell ordinaire, une DLL injectée dans un brave.exe vierge, la même injection avec une sécurité COM différente (`CoInitializeSecurity` en IMPERSONATE), puis une injection dans un brave.exe vivant, avec une vraie session de navigateur ouverte. J'ai avancé avec GLM 5.3 en appui, en lisant la doc de l'API COM et en ajustant les paramètres d'appel entre chaque test. Les quatre contextes donnent le même résultat.
 
 ![Résultat obtenu depuis la DLL injectée dans le navigateur vivant : CoInitializeSecurity en RPC_E_TOO_LATE (sécurité du proxy posée trop tard), DecryptData en 0x8004A001 (échec d'identification du processus appelant)](img/02-hresult-0xa001.png)
 
