@@ -1,6 +1,6 @@
 # Cyberportofolio
 
-Ce dépôt réunit mes travaux pratiques : des scénarios d'incident joués dans mon homelab, des analyses de captures réseau et de malware, un playbook de réponse à incident et une étude de risque EBIOS RM.
+Ce dépôt réunit mes travaux pratiques : des scénarios d'incident, des analyses de captures réseau et de malware, un playbook de réponse à incident et une étude de risque EBIOS RM.
 
 À lire en premier : [la série Incident Windows](incidents/2026-12-07-chaine-intrusion-windows/), en trois parties : l'intrusion, l'ouverture du coffre de mots de passe, puis l'enquête à partir d'une alerte Wazuh.
 
