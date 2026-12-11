@@ -1,4 +1,4 @@
-# App-Bound Encryption de Brave : injection mémoire et coffre ouvert
+# Incident Windows partie 2 : App-Bound Encryption de Brave, injection mémoire et coffre ouvert
 
 **Outils :** Kali, PowerShell, Sysmon, Brave 158
 
